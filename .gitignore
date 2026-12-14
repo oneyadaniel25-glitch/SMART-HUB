@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.owner_password
+.secret_key
+.vylo_sso_secret
+.env
+app.py.before*
+*.tar.gz

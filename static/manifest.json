@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "SMART HUB",
+  "short_name": "SMART HUB",
+  "description": "One company. Many possibilities.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050522",
+  "theme_color": "#08082b",
+  "icons": [
+    {
+      "src": "/static/smart-hub-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
